@@ -82,7 +82,7 @@ export default function AdminOverviewPage() {
         </div>
       </div>
 
-      <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+      {/* <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
         <Link
           href="/registrations"
           className="rounded-2xl border border-[#e3dec8] bg-white p-5 hover:border-[#927F1D] transition"
@@ -113,7 +113,7 @@ export default function AdminOverviewPage() {
             Track Interested / Not Interested WhatsApp replies for telecalling.
           </p>
         </Link>
-      </div>
+      </div> */}
 
       <div className="mt-6 overflow-x-auto rounded-2xl border border-[#e3dec8] bg-white">
         <div className="flex items-center justify-between border-b border-[#e3dec8] px-5 py-3.5">
